@@ -1,3 +1,13 @@
+1.9.4: No crashes with servers' custom components; start-up prewarm progress on the SWML line.
+
+1.9.3: Updated for Stormworks v1.15.28.
+
+1.9.2: Spawning and taking back very large vehicles (hundreds of bodies) no longer freezes the game for seconds, and loading them into the workbench is several times faster.
+
+1.9.1: Hinges, turret rings, pivots and other multi-part blocks no longer vanish at spawn.
+
+1.9.0: Runs on SWML dedicated servers; faster spawning for vehicles with many bodies.
+
 1.8.2: Keeps your character's look when starting a new world.
 
 1.8.1: Speed up workbench loading and spawning for vehicles with many bodies.
